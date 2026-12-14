@@ -68,8 +68,8 @@ if (count('customers') === 0) {
   addCustomer.run(`James Doe`, `jamedoe@domain.com`); // id 3
 
   const addOrder = db.prepare(`INSERT INTO orders (customer_id) VALUES (?)`);
-  addOrder.run(`1`);
-  addOrder.run(`2`);
+  addOrder.run(1);
+  addOrder.run(2);
 
   const addItem = db.prepare(
     `INSERT INTO order_items (order_id, product_id, quantity, price) VALUES (?, ?, ?, ?)`
